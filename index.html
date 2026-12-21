@@ -13,98 +13,121 @@
 <meta property="og:image" content="https://galessiorob.github.io/images/gabriela.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="hero">
-  <div class="intro">
-    <nav aria-label="Sections">
-      <a href="#experience">Experience</a><a href="#education">Education</a><a href="#editing">Editing</a><a href="#contact">Contact</a>
-    </nav>
-    <div class="pitch">
+<div class="page">
+  <header>
+    <!-- To change the photo, replace images/gabriela.jpg with a portrait image of the same name. -->
+    <img src="images/gabriela.jpg" width="1200" height="1640" alt="Portrait of Gabriela Alessio">
+    <div class="id">
       <h1>Gabriela Alessio</h1>
-      <p class="thesis">I measure whether AI systems are doing their job.</p>
-      <p>I’m a Staff Applied Scientist at Ramp, working on evals. Before that I spent almost six years at Netflix, most recently building LLM judges for show synopses.</p>
+      <p>Staff Applied Scientist, Ramp</p>
+      <p>San Francisco Bay Area</p>
+      <ul id="contact">
+        <li><a href="mailto:alessio.gabriela@gmail.com">alessio.gabriela@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/gabrielaalessio">LinkedIn</a></li>
+        <li><a href="https://github.com/galessiorob">GitHub</a></li>
+      </ul>
     </div>
-  </div>
-  <!-- To change the photo, replace images/gabriela.jpg with a portrait image of the same name. -->
-  <img class="photo" src="images/gabriela.jpg" width="1200" height="1640" alt="Portrait of Gabriela Alessio">
-</header>
+    <nav aria-label="Sections">
+      <a href="#evals">Evals</a><a href="#experience">Experience</a><a href="#editing">Editing</a><a href="#skills">Skills</a><a href="#education">Education</a>
+    </nav>
+  </header>
 
-<main id="main">
-  <section id="approach" class="split">
-    <h2>How I think about evals</h2>
-    <div class="prose">
-      <p>A good eval lets you trace the headline number back to the part you changed. Without that, you know something moved and nothing else.</p>
-      <p>So most of my attention goes to the data underneath: how it was collected, where the noise comes from, and whether it was labeled at the right grain. A trusted golden set is expensive to build, and worth it, because you can keep running against it.</p>
+  <main id="main">
+    <div class="intro">
+      <p>I measure whether AI systems are doing their job. I’m a Staff Applied Scientist at Ramp, working on evals.</p>
+      <p>Before that I spent almost six years at Netflix, most recently building LLM judges for show synopses. Earlier I ran experiments at Atlassian and GitHub, where I built the company’s A/B testing framework. I also edit for the <a href="#editing">Journal of Open Source Software</a>.</p>
     </div>
-  </section>
 
-  <section id="experience">
-    <h2>Experience, to scale</h2>
-    <div class="axis" aria-hidden="true"><div><span style="left:3.36%">2015</span><span style="left:11.41%" class=minor>2016</span><span style="left:19.46%">2017</span><span style="left:27.52%" class=minor>2018</span><span style="left:35.57%">2019</span><span style="left:43.62%" class=minor>2020</span><span style="left:51.68%">2021</span><span style="left:59.73%" class=minor>2022</span><span style="left:67.79%">2023</span><span style="left:75.84%" class=minor>2024</span><span style="left:83.89%">2025</span><span style="left:91.95%" class=minor>2026</span></div></div>
-    <ol class="jobs">
-      <li class="job now">
-        <div class="who"><h3>Staff Applied Scientist</h3><p class="org">Ramp</p><p class="when">Nov 2026 to now</p></div>
-        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:98.66%;width:1.34%"></span></div><ul><li>Evals: measuring how well AI products do what people ask of them.</li></ul></div>
-      </li>
-      <li class="job ">
-        <div class="who"><h3>Staff Analytics Engineer</h3><p class="org">Netflix</p><p class="when">Dec 2020 to Sep 2026</p></div>
-        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:51.01%;width:46.98%"></span></div><ul><li>Designed LLM-as-a-Judge systems that score show synopses against expert writers’ standards, from golden dataset to production.</li><li>Ran human annotation programs end to end: guidelines, error taxonomy, adjudication, vendors, and inter-rater reliability.</li><li>Designed quality sampling and drift detection for AI-generated copy, and the telemetry that made those pipelines observable.</li><li>Used experiments and off-policy evaluation to test whether better copy changed what members did.</li></ul></div>
-      </li>
-      <li class="job side">
-        <div class="who"><h3>Editor</h3><p class="org">Journal of Open Source Software</p><p class="when">2020 to now</p></div>
-        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:43.62%;width:56.38%"></span></div><ul><li>Volunteer editor for data science and open source software submissions, alongside the day job.</li></ul></div>
-      </li>
-      <li class="job ">
-        <div class="who"><h3>Data Scientist</h3><p class="org">Atlassian</p><p class="when">Jun 2020 to Dec 2020</p></div>
-        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:46.98%;width:4.03%"></span></div><ul><li>Ran marketplace experiments on app adoption, discovery and retention, and helped design pricing tests.</li><li>Built analytics on how developers use APIs, documentation and platform features.</li></ul></div>
-      </li>
-      <li class="job ">
-        <div class="who"><h3>Data Scientist</h3><p class="org">GitHub</p><p class="when">Sep 2017 to Jun 2020</p></div>
-        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:24.83%;width:22.15%"></span></div><ul><li>Built the company’s A/B testing framework, process and reporting from the ground up.</li><li>Ran experiments on GitHub Marketplace pricing, placement and app discovery.</li><li>Engineered the canonical model for conversion and financial reporting.</li><li>Led the founding of GitHub’s Latinx employee group and worked on the first PyCon Latam.</li></ul></div>
-      </li>
-      <li class="job ">
-        <div class="who"><h3>Marketing Data Analyst</h3><p class="org">Salesforce AppExchange</p><p class="when">Feb 2017 to Sep 2017</p></div>
-        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:20.13%;width:4.70%"></span></div><ul><li>Built measurement frameworks and predictive analytics for AppExchange go-to-market.</li></ul></div>
-      </li>
-      <li class="job ">
-        <div class="who"><h3>Digital Product Analyst</h3><p class="org">Gap Inc.</p><p class="when">Jul 2016 to Feb 2017</p></div>
-        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:15.44%;width:4.70%"></span></div><ul><li>Targeted personalization campaigns that raised first-week engagement 35%.</li><li>Localized assortments by geography, lifting average sales 10%.</li></ul></div>
-      </li>
-      <li class="job ">
-        <div class="who"><h3>Graduate Research Assistant</h3><p class="org">University of San Francisco</p><p class="when">Aug 2014 to May 2016</p></div>
-        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:0.00%;width:14.77%"></span></div><ul><li>Loyalty analytics, segmentation and pricing for a major hotel chain.</li></ul></div>
-      </li>
-    </ol>
-  </section>
+    <section id="evals">
+      <h2>How I think about evals</h2>
+      <p>A good eval lets you trace the headline number back to the part you changed. Without that, you know something moved and nothing else. So most of my attention goes to the data underneath, starting with whether the people labeling it actually agree.</p>
+      <figure>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <ul class="key">
+          <li><i class="p"></i>Both raters pass <b id="np">85</b></li>
+          <li><i class="d"></i>They disagree <b>10</b></li>
+          <li><i class="f"></i>Both raters fail <b id="nf">5</b></li>
+        </ul>
+        <label for="rate">Share of items each rater passes: <output id="ro" for="rate">90%</output></label>
+        <input type="range" id="rate" min="50" max="95" step="1" value="90">
+        <dl aria-live="polite">
+          <div><dt>Raw agreement</dt><dd>90%</dd></div>
+          <div><dt>Cohen’s kappa</dt><dd id="k">0.44</dd></div>
+        </dl>
+        <figcaption>Two raters label the same 100 items and always agree on 90. Drag the slider: as passes become the norm, more of that agreement is what chance alone would give you, and kappa falls. Raw agreement never shows it.</figcaption>
+      </figure>
+    </section>
 
-  <section id="skills" class="split">
-    <h2>Skills</h2>
-    <ul class="plain">
-      <li><strong>Evaluation</strong> LLM judges, annotation and rubric design, golden datasets, inter-rater reliability, sampling, drift detection</li>
-      <li><strong>Experimentation</strong> A/B testing, causal inference, off-policy evaluation, power analysis, metric design</li>
-      <li><strong>Data</strong> Python, SQL, Spark, dbt, pipeline design, telemetry, Looker, Tableau, Mode, Streamlit</li>
-    </ul>
-  </section>
+    <section id="experience">
+      <h2>Experience</h2>
+      <ol class="jobs">
+        <li>
+          <p class="when">Nov&nbsp;2026 to now</p>
+          <div>
+            <h3>Staff Applied Scientist, <span>Ramp</span></h3>
+            <ul><li>Evals: measuring how well AI products do what people ask of them.</li></ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Dec&nbsp;2020 to Sep&nbsp;2026</p>
+          <div>
+            <h3>Staff Analytics Engineer, <span>Netflix</span></h3>
+            <ul><li>Designed LLM-as-a-Judge systems that score show synopses against expert writers’ standards, from golden dataset to production.</li><li>Ran human annotation programs end to end: guidelines, error taxonomy, adjudication, vendors, and inter-rater reliability.</li><li>Designed quality sampling and drift detection for AI-generated copy, and the telemetry that made those pipelines observable.</li><li>Used experiments and off-policy evaluation to test whether better copy changed what members did.</li></ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">2020 to now</p>
+          <div>
+            <h3>Editor, <span>Journal of Open Source Software</span></h3>
+            <ul><li>Volunteer editor for data science and open source software submissions, alongside the day job.</li></ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Jun&nbsp;2020 to Dec&nbsp;2020</p>
+          <div>
+            <h3>Data Scientist, <span>Atlassian</span></h3>
+            <ul><li>Ran marketplace experiments on app adoption, discovery and retention, and helped design pricing tests.</li><li>Built analytics on how developers use APIs, documentation and platform features.</li></ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Sep&nbsp;2017 to Jun&nbsp;2020</p>
+          <div>
+            <h3>Data Scientist, <span>GitHub</span></h3>
+            <ul><li>Built the company’s A/B testing framework, process and reporting from the ground up.</li><li>Ran experiments on GitHub Marketplace pricing, placement and app discovery.</li><li>Engineered the canonical model for conversion and financial reporting.</li><li>Led the founding of GitHub’s Latinx employee group and worked on the first PyCon Latam.</li></ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Feb&nbsp;2017 to Sep&nbsp;2017</p>
+          <div>
+            <h3>Marketing Data Analyst, <span>Salesforce AppExchange</span></h3>
+            <ul><li>Built measurement frameworks and predictive analytics for AppExchange go-to-market.</li></ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Jul&nbsp;2016 to Feb&nbsp;2017</p>
+          <div>
+            <h3>Digital Product Analyst, <span>Gap Inc.</span></h3>
+            <ul><li>Targeted personalization campaigns that raised first-week engagement 35%.</li><li>Localized assortments by geography, lifting average sales 10%.</li></ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Aug&nbsp;2014 to May&nbsp;2016</p>
+          <div>
+            <h3>Graduate Research Assistant, <span>University of San Francisco</span></h3>
+            <ul><li>Loyalty analytics, segmentation and pricing for a major hotel chain.</li></ul>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-  <section id="education" class="split">
-    <h2>Education</h2>
-    <ul class="plain">
-      <li><strong>Joint MBA and MS in Data Science</strong> University of San Francisco, 2016</li>
-      <li><strong>BE, Chemical Engineering</strong> Universidad Iberoamericana, 2010</li>
-      <li><strong>Machine Learning Certificate</strong> MIT, 2020</li>
-      <li><strong>Growth Marketing Certificate</strong> Stanford University, 2016</li>
-      <li><strong>Diploma, International Finance and Economics</strong> UC Berkeley, 2014</li>
-    </ul>
-  </section>
-
-  <section id="editing" class="split">
-    <h2>Editing for open source</h2>
-    <div>
-      <p class="lead">Since 2020 I’ve edited for the <a href="https://joss.theoj.org/">Journal of Open Source Software</a>, taking 18 research packages through open peer review to publication. A few of them:</p>
+    <section id="editing">
+      <h2>Editing for open source</h2>
+      <p>Since 2020 I’ve edited for the <a href="https://joss.theoj.org/">Journal of Open Source Software</a>, taking 18 research packages through open peer review to publication. A few of them:</p>
       <ul class="papers">
         <li><a href="https://doi.org/10.21105/joss.06143">PerMetrics: A Framework of Performance Metrics for Machine Learning Models</a></li>
         <li><a href="https://doi.org/10.21105/joss.04022">helayo: Reconstructing Sanskrit texts from manuscript witnesses</a></li>
@@ -130,16 +153,45 @@
         <li><a href="https://doi.org/10.21105/joss.02448">Chips-n-Salsa: A Java Library of Customizable, Hybridizable, Iterative, Parallel, Stochastic, and Self-Adaptive Local Search Algorithms</a></li>
         </ul>
       </details>
-      <p class="meta"><a href="https://joss.theoj.org/papers/edited_by/@galessiorob">Current list on the JOSS site</a></p>
-    </div>
-  </section>
-</main>
+      <p><a href="https://joss.theoj.org/papers/edited_by/@galessiorob">Current list on the JOSS site</a></p>
+    </section>
 
-<footer id="contact">
-  <h2>Say hello</h2>
-  <p class="mail"><a href="mailto:alessio.gabriela@gmail.com">alessio.gabriela@gmail.com</a></p>
-  <p><a href="https://www.linkedin.com/in/gabrielaalessio">LinkedIn</a> <a href="https://github.com/galessiorob">GitHub</a></p>
-  <p>San Francisco Bay Area</p>
-</footer>
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="pairs">
+        <dt>Evaluation</dt><dd>LLM judges, annotation and rubric design, golden datasets, inter-rater reliability, sampling, drift detection</dd>
+        <dt>Experimentation</dt><dd>A/B testing, causal inference, off-policy evaluation, power analysis, metric design</dd>
+        <dt>Data</dt><dd>Python, SQL, Spark, dbt, pipeline design, telemetry, Looker, Tableau, Mode, Streamlit</dd>
+      </dl>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <dl class="pairs">
+        <dt>2016</dt><dd>Joint MBA and MS in Data Science, University of San Francisco</dd>
+        <dt>2010</dt><dd>BE in Chemical Engineering, Universidad Iberoamericana</dd>
+        <dt>Certificates</dt><dd>Machine Learning, MIT, 2020<br>Growth Marketing, Stanford University, 2016<br>International Finance and Economics, UC Berkeley, 2014</dd>
+      </dl>
+    </section>
+  </main>
+</div>
+<script>
+{
+  const $ = id => document.getElementById(id), rate = $('rate');
+  $('dots').innerHTML = '<i></i>'.repeat(100);
+  const draw = () => {
+    // Equal pass rates and 10 disagreements, split 5 and 5.
+    const p = +rate.value, pass = p - 5, chance = (p / 100) ** 2 + (1 - p / 100) ** 2;
+    const kappa = (0.9 - chance) / (1 - chance);
+    [...$('dots').children].forEach((d, i) => d.className = i < pass ? 'p' : i < pass + 10 ? 'd' : 'f');
+    $('np').textContent = pass;
+    $('nf').textContent = 90 - pass;
+    $('ro').textContent = p + '%';
+    $('k').textContent = kappa.toFixed(2).replace('-', '\u2212');
+  };
+  rate.addEventListener('input', draw);
+  draw();
+}
+</script>
 </body>
 </html>
