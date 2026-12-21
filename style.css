@@ -49,7 +49,7 @@ nav a:hover { text-decoration: underline; }
 h1 { font-size: clamp(3rem, 7.6vw, 7rem); font-weight: 800; letter-spacing: -.045em; line-height: .92; }
 .thesis { font-size: clamp(1.4rem, 2.4vw, 2.1rem); font-weight: 500; line-height: 1.2; margin: 1.75rem 0 1.25rem; max-width: 24ch; color: var(--orange); }
 .pitch p:last-child { max-width: 46ch; }
-.photo { width: 100%; height: 100%; object-fit: cover; object-position: 45% 30%; display: block; }
+.photo { width: 100%; height: 100%; object-fit: cover; object-position: 45% 40%; display: block; }
 @media (min-width: 801px) { .hero { position: relative; } .photo { position: absolute; right: 0; top: 0; width: 38%; } }
 
 /* Sections */
@@ -59,10 +59,6 @@ section:last-child { padding-bottom: clamp(3.5rem, 7vw, 6rem); }
 h2 { font-size: 1.75rem; font-weight: 750; letter-spacing: -.02em; }
 .split { display: grid; grid-template-columns: var(--label) minmax(0, 44rem); gap: 1.5rem var(--gap); }
 .meta { color: var(--soft); font-size: 1rem; }
-article + article { margin-top: 2.5rem; }
-article h3 { font-size: clamp(1.4rem, 2.4vw, 2rem); font-weight: 700; letter-spacing: -.02em; margin-bottom: .6rem; }
-article .meta { margin-top: .4rem; }
-article + article h3 { font-size: 1.4rem; }
 .prose p + p { margin-top: 1rem; }
 
 /* Career chart: bar position and length are true to scale */
@@ -76,7 +72,8 @@ article + article h3 { font-size: 1.4rem; }
 .bar { position: absolute; inset: 0 auto 0 0; background: var(--violet); }
 .now .bar { background: var(--orange); }
 .side .bar { background: var(--cyan); }
-.what p { margin-top: .6rem; max-width: 44rem; }
+.what ul { margin-top: .6rem; max-width: 44rem; }
+.what li + li { margin-top: .35rem; }
 
 .plain li + li { margin-top: .9rem; }
 .plain strong { display: block; font-weight: 700; }
