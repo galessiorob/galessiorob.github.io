@@ -1,415 +1,151 @@
 <!DOCTYPE html>
-<html lang="zxx">
-
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>Home | Gabriela Alessio</title>
-
-  <!-- mobile responsive meta -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  
-  <!-- ** Plugins Needed for the Project ** -->
-  <!-- Bootstrap -->
-  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
-  <!-- slick slider -->
-  <link rel="stylesheet" href="plugins/slick/slick.css">
-  <!-- themefy-icon -->
-  <link rel="stylesheet" href="plugins/themify-icons/themify-icons.css">
-
-  <!-- Main Stylesheet -->
-  <link href="css/style.css" rel="stylesheet">
-  
-  <!--Favicon-->
-  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
-  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriela Alessio, Staff Applied Scientist</title>
+<meta name="description" content="Gabriela Alessio is a Staff Applied Scientist at Ramp working on evals. Previously Netflix, Atlassian and GitHub. JOSS editor since 2020.">
+<link rel="canonical" href="https://galessiorob.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Gabriela Alessio">
+<meta property="og:description" content="Gabriela Alessio is a Staff Applied Scientist at Ramp working on evals. Previously Netflix, Atlassian and GitHub. JOSS editor since 2020.">
+<meta property="og:url" content="https://galessiorob.github.io/">
+<meta property="og:image" content="https://galessiorob.github.io/images/gabriela.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  
-
-<header class="navigation fixed-top">
-  <nav class="navbar navbar-expand-lg navbar-dark">
-    <!-- <a class="navbar-brand font-tertiary h3" href="index.html"><img src="images/logo.png" alt="Myself"></a> -->
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation"
-      aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse text-center" id="navigation">
-      <ul class="navbar-nav ml-auto">
-        <li class="nav-item active">
-          <a class="nav-link" href="index.html">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="about.html">about</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="portfolio.html">Portfolio</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="contact.html">Contact</a>
-        </li>
-      </ul>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero">
+  <div class="intro">
+    <nav aria-label="Sections">
+      <a href="#work">Work</a><a href="#experience">Experience</a><a href="#editing">Editing</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="pitch">
+      <h1>Gabriela Alessio</h1>
+      <p class="thesis">I measure whether AI systems are doing their job.</p>
+      <p>I’m a Staff Applied Scientist at Ramp, working on evals. Before that I spent almost six years at Netflix, most recently building LLM judges for show synopses.</p>
     </div>
-  </nav>
+  </div>
+  <!-- To change the photo, replace images/gabriela.jpg with a portrait image of the same name. -->
+  <img class="photo" src="images/gabriela.jpg" width="771" height="1008" alt="Portrait of Gabriela Alessio">
 </header>
 
-<!-- hero area -->
-<section class="hero-area bg-primary" id="parallax">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-11 mx-auto">
-        <h1 class="text-white font-tertiary">Hi! I’m Gabriela <br> Data & Product person</h1>
-      </div>
+<main id="main">
+  <section id="work" class="split">
+    <h2>Work you can read</h2>
+    <div>
+      <article>
+        <h3><a href="https://netflixtechblog.com/evaluating-netflix-show-synopses-with-llm-as-a-judge-6269251e6f28">Evaluating Netflix Show Synopses with LLM-as-a-Judge</a></h3>
+        <p>How we taught LLM judges to score synopsis quality the way expert writers do, then checked that the scores line up with what members actually watch.</p>
+        <p class="meta">Netflix Tech Blog, April 2026. With Cameron Taylor and Cameron R. Wolfe.</p>
+      </article>
+      <article>
+        <h3>Analytics Interpreted: A Compilation of Perspectives</h3>
+        <p>Contributing author to a collection of essays by analytics practitioners.</p>
+        <p class="meta">Women in Analytics, 2021.</p>
+      </article>
     </div>
-  </div>
-  <div class="layer-bg w-100">
-    <img class="img-fluid w-100" src="images/illustrations/leaf-bg.png" alt="bg-shape">
-  </div>
-  <div class="layer" id="l2">
-    <img src="images/illustrations/dots-cyan.png" alt="bg-shape">
-  </div>
-  <div class="layer" id="l3">
-    <img src="images/illustrations/leaf-orange.png" alt="bg-shape">
-  </div>
-  <div class="layer" id="l4">
-    <img src="images/illustrations/dots-orange.png" alt="bg-shape">
-  </div>
-  <div class="layer" id="l5">
-    <img src="images/illustrations/leaf-yellow.png" alt="bg-shape">
-  </div>
-  <div class="layer" id="l6">
-    <img src="images/illustrations/leaf-cyan.png" alt="bg-shape">
-  </div>
-  <div class="layer" id="l7">
-    <img src="images/illustrations/dots-group-orange.png" alt="bg-shape">
-  </div>
-  <div class="layer" id="l8">
-    <img src="images/illustrations/leaf-pink-round.png" alt="bg-shape">
-  </div>
-  <div class="layer" id="l9">
-    <img src="images/illustrations/leaf-cyan-2.png" alt="bg-shape">
-  </div>
-  <!-- social icon -->
-  <ul class="list-unstyled ml-5 mt-3 position-relative zindex-1">
-    <li class="mb-3"><a class="text-white" href="https://github.com/galessiorob"><i class="ti-github"></i></a></li>
-    <li class="mb-3"><a class="text-white" href="https://www.facebook.com/galessiorob"><i class="ti-facebook"></i></a></li>
-    <li class="mb-3"><a class="text-white" href="https://www.instagram.com/galessiorob/?hl=en"><i class="ti-instagram"></i></a></li>
-    <li class="mb-3"><a class="text-white" href="https://www.linkedin.com/in/gabrielaalessio"><i class="ti-linkedin"></i></a></li>
-    <li class="mb-3"><a class="text-white" href="https://twitter.com/galessiorob?lang=en"><i class="ti-twitter"></i></a></li>
-  </ul>
-  <!-- /social icon -->
-</section>
-<!-- /hero area -->
+  </section>
 
-<!-- about -->
-<section class="section">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-10 mx-auto text-center">
-        <p class="font-secondary paragraph-lg text-dark">I am Data Scientist at GitHub working to make 
-          the world’s largest software development platform better by leveraging our unique data to drive 
-          product and business decisions. I am obsessed with understanding users through data and effectively 
-          communicating and coordinating with other teams to solve pain points and delight through features.</p>
-        <a href="about.html" class="btn btn-transparent">know more</a>
-      </div>
+  <section id="approach" class="split">
+    <h2>How I think about evals</h2>
+    <div class="prose">
+      <p>A good eval lets you trace the headline number back to the part you changed. Without that, you know something moved and nothing else.</p>
+      <p>So most of my attention goes to the data underneath: how it was collected, where the noise comes from, and whether it was labeled at the right grain. A trusted golden set is expensive to build, and worth it, because you can keep running against it.</p>
     </div>
-  </div>
-</section>
-<!-- /about -->
+  </section>
 
-<!-- skills -->
-<section class="section">
-  <div class="container">
-    <div class="row">
-      <div class="col-12 text-center">
-        <h2 class="section-title">Skills</h2>
-      </div>
-      <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
-        <div class="card active-bg-primary hover-shadow shadow">
-          <div class="card-body text-center px-4 py-5">
-            <i class="ti-vector icon mb-5 d-inline-block"></i>
-            <h4 class="mb-4">Analysis & Engineering</h4>
-            <div class="lists">
-              <li style="text-align: left">A/B testing for new features, growth efforts and user flows</li>
-              <li style="text-align: left">ETLing and Data Warehouse design</li>
-              <li style="text-align: left">Metric definition, deep dives and forecasting</li>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
-        <div class="card hover-shadow shadow">
-          <div class="card-body text-center px-4 py-5">
-            <i class="ti-palette icon mb-5 d-inline-block"></i>
-            <h4 class="mb-4">Data Visualization & Presentation</h4>
-            <div class="lists">
-              <li style="text-align: left">Audience adapted dashboard design</li>
-              <li style="text-align: left">Multiple visualization tools inlcuding OSS</li>
-              <li style="text-align: left">Datapack publishing and resource presentations</li>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
-        <div class="card active-bg-primary hover-shadow shadow">
-          <div class="card-body text-center px-4 py-5">
-            <i class="ti-vector icon mb-5 d-inline-block"></i>
-            <h4 class="mb-4">Project & Product Management</h4>
-            <div class="lists">
-              <li style="text-align: left">Product strategy planning, prioritization and implementation</li>
-              <li style="text-align: left">Project execution with risk management & OKR tracking & communication plan</li>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-sm-6 mb-4 mb-lg-0">
-        <div class="card hover-shadow shadow">
-          <div class="card-body text-center px-4 py-5">
-            <i class="ti-panel icon mb-5 d-inline-block"></i>
-            <h4 class="mb-4">Team & Stakeholder Management</h4>
-            <div class="lists">
-              <li style="text-align: left">Coordination and delegation based on feature prioritization</li>
-              <li style="text-align: left">Stakeholder and exec communication based on interest and influence level</li>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- /skills -->
+  <section id="experience">
+    <h2>Experience, to scale</h2>
+    <div class="axis" aria-hidden="true"><div><span style="left:3.36%">2015</span><span style="left:11.41%" class=minor>2016</span><span style="left:19.46%">2017</span><span style="left:27.52%" class=minor>2018</span><span style="left:35.57%">2019</span><span style="left:43.62%" class=minor>2020</span><span style="left:51.68%">2021</span><span style="left:59.73%" class=minor>2022</span><span style="left:67.79%">2023</span><span style="left:75.84%" class=minor>2024</span><span style="left:83.89%">2025</span><span style="left:91.95%" class=minor>2026</span></div></div>
+    <ol class="jobs">
+      <li class="job now">
+        <div class="who"><h3>Staff Applied Scientist</h3><p class="org">Ramp</p><p class="when">Nov 2026 to now</p></div>
+        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:98.66%;width:1.34%"></span></div><p>Evals: measuring how well AI products do what people ask of them.</p></div>
+      </li>
+      <li class="job ">
+        <div class="who"><h3>Staff Analytics Engineer</h3><p class="org">Netflix</p><p class="when">Dec 2020 to Sep 2026</p></div>
+        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:51.01%;width:46.98%"></span></div><p>Evaluation, quality sampling and observability for generative AI pipelines, including the LLM judges described in the post above.</p></div>
+      </li>
+      <li class="job side">
+        <div class="who"><h3>Editor</h3><p class="org">Journal of Open Source Software</p><p class="when">2020 to now</p></div>
+        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:43.62%;width:56.38%"></span></div><p>Volunteer editor for data science and open source software submissions, alongside the day job.</p></div>
+      </li>
+      <li class="job ">
+        <div class="who"><h3>Data Scientist</h3><p class="org">Atlassian</p><p class="when">Jun 2020 to Dec 2020</p></div>
+        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:46.98%;width:4.03%"></span></div><p>Marketplace experiments: app discovery, adoption, retention and pricing.</p></div>
+      </li>
+      <li class="job ">
+        <div class="who"><h3>Data Scientist</h3><p class="org">GitHub</p><p class="when">Sep 2017 to Jun 2020</p></div>
+        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:24.83%;width:22.15%"></span></div><p>Built the company’s A/B testing framework, process and reporting from the ground up, and the canonical model for conversion and financial reporting. Led the founding of GitHub’s Latinx employee group and worked on the first PyCon Latam.</p></div>
+      </li>
+      <li class="job ">
+        <div class="who"><h3>Data Analyst</h3><p class="org">Salesforce AppExchange</p><p class="when">Feb 2017 to Sep 2017</p></div>
+        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:20.13%;width:4.70%"></span></div><p>Measurement and predictive analytics for the app marketplace.</p></div>
+      </li>
+      <li class="job ">
+        <div class="who"><h3>Digital Product Analyst</h3><p class="org">Gap Inc.</p><p class="when">Jul 2016 to Feb 2017</p></div>
+        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:15.44%;width:4.70%"></span></div><p>Personalization campaigns and localized assortments.</p></div>
+      </li>
+      <li class="job ">
+        <div class="who"><h3>Researcher</h3><p class="org">University of San Francisco</p><p class="when">Aug 2014 to May 2016</p></div>
+        <div class="what"><div class="track" aria-hidden="true"><span class="bar" style="left:0.00%;width:14.77%"></span></div></div>
+      </li>
+    </ol>
+  </section>
 
-<!-- experience -->
-<section class="section">
-  <div class="container">
-    <div class="row justify-content-around">
-      <div class="col-lg-12 text-center">
-        <h2 class="section-title">Experience</h2>
-      </div>
-      <div class="col-lg-3 col-md-4 text-center">
-        <img src="images/experience/icon-1.png" alt="icon">
-        <p class="mb-0">Aug 2014 - May 2016</p>
-        <h4>Researcher</h4>
-        <h6 class="text-light">USF</h6>
-      </div>
-      <div class="col-lg-3 col-md-4 text-center">
-        <img src="images/experience/icon-1.png" alt="icon">
-        <p class="mb-0">Jul 2016 - Feb 2017</p>
-        <h4>Digital Product Analyst</h4>
-        <h6 class="text-light">Gap Inc</h6>
-      </div>
-      <div class="col-lg-3 col-md-4 text-center">
-        <img src="images/experience/icon-2.png" alt="icon">
-        <p class="mb-0">Feb 2017 - Sep 2017</p>
-        <h4>Data Analyst</h4>
-        <h6 class="text-light">Salesforce, AppExchange</h6>
-      </div>
-      <div class="col-lg-3 col-md-4 text-center">
-        <img src="images/experience/icon-3.png" alt="icon">
-        <p class="mb-0">Sep 2017 - Present</p>
-        <h4>Data Scientist</h4>
-        <h6 class="text-light">GitHub</h6>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- ./experience -->
+  <section id="education" class="split">
+    <h2>Education</h2>
+    <ul class="plain">
+      <li><strong>MBA, concentration in Data Analysis</strong> University of San Francisco, 2016</li>
+      <li><strong>BE, Chemical Engineering</strong> Universidad Iberoamericana, 2010</li>
+      <li><strong>Machine Learning Certificate</strong> MIT, 2020</li>
+      <li><strong>Diploma, International Finance and Economics</strong> UC Berkeley, 2014</li>
+    </ul>
+  </section>
 
-<!-- education -->
-<section class="section position-relative">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12 text-center">
-        <h2 class="section-title">Education</h2>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-80">
-        <div class="d-flex">
-          <div class="mr-lg-5 mr-3">
-            <i class="ti-medall icon icon-light icon-bg bg-white shadow rounded-circle d-block"></i>
-          </div>
-          <div>
-            <p class="text-dark mb-1">2016</p>
-            <h4>MBA, concentration in Data Analysis</h4>
-            <p class="mb-0 text-light">University of San Francisco</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-80">
-        <div class="d-flex">
-          <div class="mr-lg-5 mr-3">
-            <i class="ti-medall icon icon-light icon-bg bg-white shadow rounded-circle d-block"></i>
-          </div>
-          <div>
-            <p class="text-dark mb-1">2020</p>
-            <h4>Machine Learning Certificate</h4>
-            <p class="mb-0 text-light">MIT</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-80">
-        <div class="d-flex">
-          <div class="mr-lg-5 mr-3">
-            <i class="ti-medall icon icon-light icon-bg bg-white shadow rounded-circle d-block"></i>
-          </div>
-          <div>
-            <p class="text-dark mb-1">2010</p>
-            <h4>BE Chemical Engineering</h4>
-            <p class="mb-0 text-light">Universidad Iberoamericana</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-80">
-        <div class="d-flex">
-          <div class="mr-lg-5 mr-3">
-            <i class="ti-medall icon icon-light icon-bg bg-white shadow rounded-circle d-block"></i>
-          </div>
-          <div>
-            <p class="text-dark mb-1">2014</p>
-            <h4>International Finance & Economics Diploma</h4>
-            <p class="mb-0 text-light">UC Berkeley</p>
-          </div>
-        </div>
-      </div>
+  <section id="editing" class="split">
+    <h2>Editing for open source</h2>
+    <div>
+      <p class="lead">Since 2020 I’ve edited for the <a href="https://joss.theoj.org/">Journal of Open Source Software</a>, taking 18 research packages through open peer review to publication. A few of them:</p>
+      <ul class="papers">
+        <li><a href="https://doi.org/10.21105/joss.06143">PerMetrics: A Framework of Performance Metrics for Machine Learning Models</a></li>
+        <li><a href="https://doi.org/10.21105/joss.04022">helayo: Reconstructing Sanskrit texts from manuscript witnesses</a></li>
+        <li><a href="https://doi.org/10.21105/joss.03859">piecewise-regression (aka segmented regression) in Python</a></li>
+        <li><a href="https://doi.org/10.21105/joss.03877">The jagstargets R package: a reproducible workflow framework for Bayesian data analysis with JAGS</a></li>
+      </ul>
+      <details>
+        <summary>Show the other 14</summary>
+        <ul class="papers">
+        <li><a href="https://doi.org/10.21105/joss.09318">assembly-theory: Open, Reproducible Calculation of Assembly Indices</a></li>
+        <li><a href="https://doi.org/10.21105/joss.06190">ProMCDA: A Python package for Probabilistic Multi-Criteria Decision Analysis</a></li>
+        <li><a href="https://doi.org/10.21105/joss.05497">OpenTera: A Framework for Telehealth Applications</a></li>
+        <li><a href="https://doi.org/10.21105/joss.04898">localcovid19now: processing and mapping COVID-19 case data at subnational scales</a></li>
+        <li><a href="https://doi.org/10.21105/joss.04816">GNOLL: Efficient Multi-Lingual Software for Real-World Dice Notation and Extensions</a></li>
+        <li><a href="https://doi.org/10.21105/joss.04133">Imagedata: A Python library to handle medical image data in NumPy array subclass Series</a></li>
+        <li><a href="https://doi.org/10.21105/joss.04166">yadg: yet another datagram</a></li>
+        <li><a href="https://doi.org/10.21105/joss.03756">A flexible search system for high-accuracy identification of biological entities and molecules</a></li>
+        <li><a href="https://doi.org/10.21105/joss.03322">IDCeMPy: Python Package for Inflated Discrete Choice Models</a></li>
+        <li><a href="https://doi.org/10.21105/joss.02805">Predihood: an open-source tool for predicting neighbourhoods' information</a></li>
+        <li><a href="https://doi.org/10.21105/joss.03024">Groupyr: Sparse Group Lasso in Python</a></li>
+        <li><a href="https://doi.org/10.21105/joss.02676">SCALAR - A Platform for Real-time Machine Learning Competitions on Data Streams</a></li>
+        <li><a href="https://doi.org/10.21105/joss.02449">Sit2StandPy: An Open-Source Python Package for Detecting and Quantifying Sit-to-Stand Transitions Using an Accelerometer on the Lower Back</a></li>
+        <li><a href="https://doi.org/10.21105/joss.02448">Chips-n-Salsa: A Java Library of Customizable, Hybridizable, Iterative, Parallel, Stochastic, and Self-Adaptive Local Search Algorithms</a></li>
+        </ul>
+      </details>
+      <p class="meta"><a href="https://joss.theoj.org/papers/edited_by/@galessiorob">Current list on the JOSS site</a></p>
     </div>
-  </div>
-  <!-- bg image -->
-  <img class="img-fluid edu-bg-image w-100" src="images/backgrounds/education-bg.png" alt="bg-image">
-</section>
-<!-- /education -->
+  </section>
+</main>
 
-<!-- portfolio -->
-<section class="section">
-  <div class="container">
-    <div class="row">
-      <div class="col-12 text-center">
-        <h2 class="section-title">Portfolio</h2>
-      </div>
-    </div>
-    <div class="row shuffle-wrapper">
-      <div class="col-lg-4 col-6 mb-4 shuffle-item">
-        <div class="position-relative rounded hover-wrapper">
-          <img src="images/portfolio/item-1.png" alt="portfolio-image" class="img-fluid rounded w-100">
-          <div class="hover-overlay">
-            <div class="hover-content">
-              <a class="btn btn-light btn-sm" href="project-single.html">view project</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-6 mb-4 shuffle-item">
-        <div class="position-relative rounded hover-wrapper">
-          <img src="images/portfolio/item-2.png" alt="portfolio-image" class="img-fluid rounded w-100">
-          <div class="hover-overlay">
-            <div class="hover-content">
-              <a class="btn btn-light btn-sm" href="project-single.html">view project</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-6 mb-4 shuffle-item">
-        <div class="position-relative rounded hover-wrapper">
-          <img src="images/portfolio/item-3.png" alt="portfolio-image" class="img-fluid rounded w-100">
-          <div class="hover-overlay">
-            <div class="hover-content">
-              <a class="btn btn-light btn-sm" href="project-single.html">view project</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-6 mb-4 shuffle-item">
-        <div class="position-relative rounded hover-wrapper">
-          <img src="images/portfolio/item-4.png" alt="portfolio-image" class="img-fluid rounded w-100">
-          <div class="hover-overlay">
-            <div class="hover-content">
-              <a class="btn btn-light btn-sm" href="project-single.html">view project</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-6 mb-4 shuffle-item">
-        <div class="position-relative rounded hover-wrapper">
-          <img src="images/portfolio/item-5.png" alt="portfolio-image" class="img-fluid rounded w-100">
-          <div class="hover-overlay">
-            <div class="hover-content">
-              <a class="btn btn-light btn-sm" href="project-single.html">view project</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- /portfolio -->
-
-<!-- contact -->
-<section class="section section-on-footer" data-background="images/backgrounds/bg-dots.png">
-  <div class="container">
-    <div class="row">
-      <div class="col-12 text-center">
-        <h2 class="section-title">Contact Info</h2>
-      </div>
-      <div class="col-lg-8 mx-auto">
-        <div class="bg-white rounded text-center p-5 shadow-down">
-          <h4 class="mb-80">Contact Form</h4>
-          <form action="#" class="row">
-            <div class="col-md-6">
-              <input type="text" id="name" name="name" placeholder="Full Name" class="form-control px-0 mb-4">
-            </div>
-            <div class="col-md-6">
-              <input type="email" id="email" name="email" placeholder="Email Address" class="form-control px-0 mb-4">
-            </div>
-            <div class="col-12">
-              <textarea name="message" id="message" class="form-control px-0 mb-4"
-                placeholder="Type Message Here"></textarea>
-            </div>
-            <div class="col-lg-6 col-10 mx-auto">
-              <button class="btn btn-primary w-100">send</button>
-            </div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- /contact -->
-
-<!-- footer -->
-<footer class="bg-dark footer-section">
-  <div class="section">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4">
-          <h5 class="text-light">Email</h5>
-          <p class="text-white paragraph-lg font-secondary">alessio.gabriela@gmail.com</p>
-        </div>
-        <div class="col-md-4">
-          <h5 class="text-light">Phone</h5>
-          <p class="text-white paragraph-lg font-secondary"></p>
-        </div>
-        <div class="col-md-4">
-          <h5 class="text-light">Address</h5>
-          <p class="text-white paragraph-lg font-secondary">San Francisco, California, USA</p>
-        </div>
-      </div>
-    </div>
-  </div>
+<footer id="contact">
+  <h2>Say hello</h2>
+  <p class="mail"><a href="mailto:alessio.gabriela@gmail.com">alessio.gabriela@gmail.com</a></p>
+  <p><a href="https://www.linkedin.com/in/gabrielaalessio">LinkedIn</a> <a href="https://github.com/galessiorob">GitHub</a></p>
+  <p>San Francisco Bay Area</p>
 </footer>
-<!-- /footer -->
-
-<!-- jQuery -->
-<script src="plugins/jQuery/jquery.min.js"></script>
-<!-- Bootstrap JS -->
-<script src="plugins/bootstrap/bootstrap.min.js"></script>
-<!-- slick slider -->
-<script src="plugins/slick/slick.min.js"></script>
-<!-- filter -->
-<script src="plugins/shuffle/shuffle.min.js"></script>
-
-<!-- Main Script -->
-<script src="js/script.js"></script>
-
 </body>
 </html>
