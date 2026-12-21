@@ -61,6 +61,10 @@ h3 span { font-weight: 400; }
 .jobs ul li { line-height: 1.5; }
 .jobs ul li + li { margin-top: .3rem; }
 
+.reading li + li { margin-top: 1.5rem; }
+.reading p { line-height: 1.5; }
+.reading .by { font: 400 .95rem/1.45 var(--sans); color: var(--soft); margin-bottom: .3rem; }
+
 .papers { margin: .75rem 0; }
 .papers li { padding: .3rem 0; line-height: 1.45; }
 summary { cursor: pointer; color: var(--accent); width: fit-content; padding: .3rem 0; }
